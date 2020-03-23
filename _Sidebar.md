@@ -1,1 +1,1 @@
-Not sure how this works..
+Galaxy notes
