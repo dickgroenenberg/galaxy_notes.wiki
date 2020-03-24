@@ -1,5 +1,5 @@
-Although it is possible to [undelete](https://help.github.com/en/github/administering-a-repository/restoring-a-deleted-repository) a Github repository (if you are an onwer).\
-You might want to backup your **repo** just in case:\
+Although it is possible to [undelete](https://help.github.com/en/github/administering-a-repository/restoring-a-deleted-repository) a Github repository (if you are an onwer),\
+you might want to backup your **repo** just in case:\
 `git clone https://github.com/repository_name.git`\
 \
 And to backup the associated **wiki** (if present):\
