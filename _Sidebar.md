@@ -1,5 +1,5 @@
 Galaxy notes:  
 * [Install Tools](https://github.com/dickgroenenberg/galaxy_notes/wiki/Install-Tools)
-* [2to3](
+* [2to3](https://github.com/dickgroenenberg/galaxy_notes/wiki/2to3)
 * [Backup Repositories](https://github.com/dickgroenenberg/galaxy_notes/wiki/Backup-repositories)
 * [Make Otu Table](https://github.com/dickgroenenberg/galaxy_notes/wiki/make-otu-table)
