@@ -3,8 +3,8 @@ version (19.09) of Naturalis:\
 \- clone the git repo\
 \- conda environment is specified in **.xml** 
 
-If the needed environment has lots of dependencies (or only a few\
-packages are needed from a channel) it can be created with a [.yml](https://github.com/naturalis/galaxy-tool-make-otu-table/blob/master/make_otu_table_environment.yml) file:\
+If an environment has lots of dependencies (or only a few packages are\
+needed from a channel) it can be created with a [.yml](https://github.com/naturalis/galaxy-tool-make-otu-table/blob/master/make_otu_table_environment.yml) file:\
 \
 `conda env create -f my_env.yml`\
 \
