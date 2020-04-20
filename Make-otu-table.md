@@ -9,9 +9,9 @@ paired-end data) and preferably trimmed.\
 **"Merge reads"** will only accept zip files. Use **"Manage ZIP"** to zip the fastq.gz pairs.\
 ***
 Temporary files created by 'Make otu table' are stored in /media/GalaxyData/database/files/\
-\- these are only visible if "rm -rf $outlocation" in make-otu-table.sh (last line) is turned off (comment).\
-By default only **galaxy** has full permissions on these temporary files. This is inconvenient when\
-trying to access these files as **ubuntu** (/media is not inside the galaxy home folder) with _sshfs_.\
-Change permissions to access these files from the ubuntu-mount:\
+\- these are only visible if "rm -rf $outlocation" in make-otu-table.sh (last line) is turned off\
+(comment). By default only **galaxy** has full permissions on these temporary files. This is\
+inconvenient when trying to access these files as **ubuntu** (/media is not inside the galaxy home\
+folder) with _sshfs_. Change permissions to access these files from the ubuntu-mount:\
 \
 `sudo chmod -R 777 /media/GalaxyData/database/files/`
