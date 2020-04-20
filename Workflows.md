@@ -10,4 +10,5 @@ tests all seven options with a single click.\
 \
 Note: This workflow starts with zipping a merged and trimmed fastq file.\
 (make-otu-table requires input to be in zip format). Make sure your input\
-is in the same format when using this workflow.
+is in the same format (ie. skip the first step of this workflow if you start\
+with a zip file).
