@@ -5,7 +5,7 @@ To be added to existing worklows\
 \
 A convenient example is the 'make-otu-table' workflow.\
 After modifying the .sh file, all seven options (Dada2, Usearch -2x,\
-Vsearch -4x) had to be tested. Now, simply invoking "this worklfow"\
+Vsearch -4x) had to be tested. Now, simply invoking [this worklfow](https://github.com/dickgroenenberg/galaxy_notes/blob/master/Files/Galaxy-Workflow-Make_otu_table_TEST_ALL.ga)\
 tests all seven options with a single click.\
 \
 Note: This workflow starts with zipping a merged and trimmed fastq file.\
