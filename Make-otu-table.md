@@ -15,3 +15,14 @@ inconvenient when trying to access these files as **ubuntu** (/media is not insi
 folder) with _sshfs_. Change permissions to access these files from the ubuntu-mount:\
 \
 `sudo chmod -R 777 /media/GalaxyData/database/files/`
+***
+Sorting of output files otu table (otutab.txt) and sequences(otu_sequences.fa) is done with\
+the **.sh** script. Dada2, Usearch and Vsearch commands are invoked by the **.py** script (the latter\
+two under _"def usearch_cluster(outputFolder)"_.\
+\
+`if args.cluster == "cluster_otus":`\
+`out, error = Popen(["usearch11", "-cluster_otus", outputFolder+"/uniques_sorted.fa", "-uparseout", outputFolder+"/cluster_file.txt", "-otus", outputFolder+"/otu_sequences.fa", "-relabel", "Otu", "-fulldp"], stdout=PIPE, stderr=PIPE).communicate()`\
+`admin_log(outputFolder, out=out.decode(), error=error.decode(), function="cluster_otus")`\
+\
+basically means:\
+**`usearch11 -cluster_otus`** followwed by all options/positional arguments (cluster_otus = Uparse).
