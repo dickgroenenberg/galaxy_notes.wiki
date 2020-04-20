@@ -4,3 +4,4 @@ Galaxy notes:
 * [Backup Repositories](https://github.com/dickgroenenberg/galaxy_notes/wiki/Backup-repositories)
 * [Multi to Singleline fas](https://github.com/dickgroenenberg/galaxy_notes/wiki/Singleline-Fasta)
 * [Make Otu Table](https://github.com/dickgroenenberg/galaxy_notes/wiki/make-otu-table)
+* [Workflows](https://github.com/dickgroenenberg/galaxy_notes/wiki/Workflows)
