@@ -2,6 +2,7 @@ Galaxy notes:
 
 * [Install Tools](https://github.com/dickgroenenberg/galaxy_notes/wiki/Install-Tools)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;envs created with .xml versus .yml
 * [2to3](https://github.com/dickgroenenberg/galaxy_notes/wiki/2to3)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;converty python2 scripts to py3
+* [Activate user] (https://github.com/dickgroenenberg/galaxy_notes/wiki/Activate-user) &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;correct user account activation issue
 * [Backup Repositories ](https://github.com/dickgroenenberg/galaxy_notes/wiki/Backup-repositories)&emsp;&emsp;&emsp; clone .git and .wiki repos
 * [Multi to Singleline fas ](https://github.com/dickgroenenberg/galaxy_notes/wiki/Singleline-Fasta)&emsp;&emsp;&emsp;convert multiline fasta files to singleline
 * [Make Otu Table](https://github.com/dickgroenenberg/galaxy_notes/wiki/make-otu-table)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;formatting peculiarities
