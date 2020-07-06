@@ -4,6 +4,7 @@ Galaxy notes:
 * [2to3](https://github.com/dickgroenenberg/galaxy_notes/wiki/2to3)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;convert python2 scripts to py3
 * [Activate user](https://github.com/dickgroenenberg/galaxy_notes/wiki/Activate-user)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;correct user account activation issue
 * [Backup Repositories ](https://github.com/dickgroenenberg/galaxy_notes/wiki/Backup-repositories)&emsp;&emsp;&emsp; clone .git and .wiki repos
+* [Conda envs](https://github.com/dickgroenenberg/galaxy_notes/wiki/Conda-envs-and-testing)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;conda envs inside vs. outside Galaxy
 * [Multi to Singleline fas ](https://github.com/dickgroenenberg/galaxy_notes/wiki/Singleline-Fasta)&emsp;&emsp;&emsp;convert multiline fasta files to singleline
 * [Make Otu Table](https://github.com/dickgroenenberg/galaxy_notes/wiki/make-otu-table)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;formatting peculiarities
 * [Workflows](https://github.com/dickgroenenberg/galaxy_notes/wiki/Workflows)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;automate Galaxy; improves repeatability and facilitates testing
