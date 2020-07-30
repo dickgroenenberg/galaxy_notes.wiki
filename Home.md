@@ -7,4 +7,5 @@ Galaxy notes:
 * [Conda envs](https://github.com/dickgroenenberg/galaxy_notes/wiki/Conda-envs-and-testing)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;conda envs inside vs. outside Galaxy
 * [Multi to Singleline fas ](https://github.com/dickgroenenberg/galaxy_notes/wiki/Singleline-Fasta)&emsp;&emsp;&emsp;convert multiline fasta files to singleline
 * [Make Otu Table](https://github.com/dickgroenenberg/galaxy_notes/wiki/make-otu-table)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;formatting peculiarities
+* [Out of Space](https://github.com/dickgroenenberg/galaxy_notes/wiki/Out-of-space-issue)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;clean Galaxy's temporary database
 * [Workflows](https://github.com/dickgroenenberg/galaxy_notes/wiki/Workflows)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;automate Galaxy; improves repeatability and facilitates testing
