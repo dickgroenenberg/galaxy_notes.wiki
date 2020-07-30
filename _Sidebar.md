@@ -6,5 +6,5 @@ Galaxy notes:
 * [Conda envs](https://github.com/dickgroenenberg/galaxy_notes/wiki/Conda-envs-and-testing)
 * [Multi to Singleline fas](https://github.com/dickgroenenberg/galaxy_notes/wiki/Singleline-Fasta)
 * [Make Otu Table](https://github.com/dickgroenenberg/galaxy_notes/wiki/make-otu-table)
-* [Clean]()
+* [Out of Space](https://github.com/dickgroenenberg/galaxy_notes/wiki/Out-of-space-issue)
 * [Workflows](https://github.com/dickgroenenberg/galaxy_notes/wiki/Workflows)
