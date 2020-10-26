@@ -9,15 +9,8 @@ Start psql\
 Connect to the galaxy database (use `\l` to show all databases):\
 `\c galaxydb`\
 \
-Toggle visibility of column names before making a query:\
-`\t`\
-\
 Show table 'galaxy_user' (use `\d` to show all tables in db):\
 `TABLE galaxy_user;`\
-\
-Show email, username, disk_usage and whether an account is deleted,\
-purged or active:\
-`SELECT email,username,disk_usage,deleted,purged,active FROM galaxy_user;`\
 \
 Show row(s) in 'galaxy_user' that have _fozzy.bear_ in email-address:\
 `SELECT * FROM galaxy_user WHERE email LIKE '%fozzy.bear%';`\
@@ -39,6 +32,11 @@ Always use full pathnames with the `COPY` command (PSQL)\
 Remember you are logged in as user _postgres_ for which the working directory is:\
 `/var/lib/postgresql` so you don't have permission to write outside that folder\
 (e.g. /home/ubuntu)\
+\
+Toggle visibility of column names before making a query:\
+`\t`\
+Show email, username, disk_usage and whether an account is deleted,purged or active:\
+`SELECT email,username,disk_usage,deleted,purged,active FROM galaxy_user;`\
 \
 To export the galaxy_user table as CSV:\
 `COPY galaxy_user TO '/var/lib/postgresql/galaxy_user.csv' CSV;`\
