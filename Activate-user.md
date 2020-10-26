@@ -9,14 +9,21 @@ Start psql\
 Connect to the galaxy database (use `\l` to show all databases):\
 `\c galaxydb`\
 \
+Toggle visibility of column names before making a query:\
+`\t`\
+\
 Show table 'galaxy_user' (use `\d` to show all tables in db):\
 `TABLE galaxy_user;`\
+\
+Show email, username, disk_usage and whether an account is deleted,\
+purged or active:\
+`SELECT email,username,disk_usage,deleted,purged,active FROM galaxy_user;`\
 \
 Show row(s) in 'galaxy_user' that have _fozzy.bear_ in email-address:\
 `SELECT * FROM galaxy_user WHERE email LIKE '%fozzy.bear%';`\
 \
 Activate user fozzy bear:\
-`UPDATE galaxy_user SET active='t' WHERE email='fozzy.bear@naturalis.nl';`\
+`UPDATE galaxy_user SET active='t' WHERE email='fozzy.bear@naturalis.nl';`
 ***
 ### About PSQL
 With multipage output use:\
@@ -24,5 +31,18 @@ With multipage output use:\
 `b` to scroll back\
 `q` to return to the command prompt\
 \
-Show all column names of table:\
+Show only column names of table:\
 `SELECT column_name FROM information_schema.columns WHERE table_name='galaxy_user';`
+***
+### Export TABLE (or SELECTION) as CSV
+Always use full pathnames with the `COPY` command (PSQL)\
+Remember you are logged in as user _postgres_ for which the working directory is:\
+`/var/lib/postgresql` so you don't have permission to write outside that folder\
+(e.g. /home/ubuntu)\
+\
+To export the galaxy_user table as CSV:\
+`COPY galaxy_user TO '/var/lib/postgresql/galaxy_user.csv' CSV;`\
+\
+To export only the email, username and disk_usage:\
+`COPY (SELECT email,username,disk_usage FROM galaxy_user) TO '/var/lib/postgresql/galaxy_usage.csv' CSV;`\
+\
