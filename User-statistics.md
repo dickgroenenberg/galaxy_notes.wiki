@@ -11,4 +11,6 @@ as user _ubuntu_\
 \
 The output file will be named "user_stats_{date_&_time}.txt"\
 \
+**user_stats_2020-10-27_16h22m.txt**\
+\
 
