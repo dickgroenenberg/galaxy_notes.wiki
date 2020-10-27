@@ -7,5 +7,5 @@ Galaxy notes:
 * [Multi to Singleline fas](https://github.com/dickgroenenberg/galaxy_notes/wiki/Singleline-Fasta)
 * [Make Otu Table](https://github.com/dickgroenenberg/galaxy_notes/wiki/make-otu-table)
 * [Out of Space](https://github.com/dickgroenenberg/galaxy_notes/wiki/Out-of-space-issue)
-* [User statistics](https://github.com/dickgroenenberg/galaxy_notes/wiki/)
+* [User statistics](https://github.com/dickgroenenberg/galaxy_notes/wiki/User-statistics)
 * [Workflows](https://github.com/dickgroenenberg/galaxy_notes/wiki/Workflows)
