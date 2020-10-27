@@ -8,4 +8,5 @@ Galaxy notes:
 * [Multi to Singleline fas ](https://github.com/dickgroenenberg/galaxy_notes/wiki/Singleline-Fasta)&emsp;&emsp;&emsp;convert multiline fasta files to singleline
 * [Make Otu Table](https://github.com/dickgroenenberg/galaxy_notes/wiki/make-otu-table)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;formatting peculiarities
 * [Out of Space](https://github.com/dickgroenenberg/galaxy_notes/wiki/Out-of-space-issue)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;clean Galaxy's temporary database
+* [User statistics](https://github.com/dickgroenenberg/galaxy_notes/wiki/User-statistics)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;obtain sorted Galaxy database User statistics (using PSQL) 
 * [Workflows](https://github.com/dickgroenenberg/galaxy_notes/wiki/Workflows)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;automate Galaxy; improves repeatability and facilitates testing
