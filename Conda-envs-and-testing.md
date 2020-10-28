@@ -15,4 +15,12 @@ python pandas requests will install the latest version of python and the package
 and requests. You can also specify version numbers: `python=3.6 pandas=1.0.1`\
 \
 List all available conda environments:\
-`conda info -e`
+`conda info -e`\
+\
+List all installed packages in **active** environment:\
+`conda list`
+
+## Check version of Python libraries
+`python`\
+`import pandas`\
+`print(pandas.__version__)`
