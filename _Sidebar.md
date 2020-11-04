@@ -1,9 +1,9 @@
 Galaxy notes:  
-* [Install Tools](https://github.com/dickgroenenberg/galaxy_notes/wiki/Install-Tools)
 * [2to3](https://github.com/dickgroenenberg/galaxy_notes/wiki/2to3)
 * [Activate user](https://github.com/dickgroenenberg/galaxy_notes/wiki/Activate-user)
 * [Backup Repositories](https://github.com/dickgroenenberg/galaxy_notes/wiki/Backup-repositories)
 * [Conda envs](https://github.com/dickgroenenberg/galaxy_notes/wiki/Conda-envs-and-testing)
+* [Install Tools](https://github.com/dickgroenenberg/galaxy_notes/wiki/Install-Tools)
 * [Multi to Singleline fas](https://github.com/dickgroenenberg/galaxy_notes/wiki/Singleline-Fasta)
 * [Make Otu Table](https://github.com/dickgroenenberg/galaxy_notes/wiki/make-otu-table)
 * [Out of Space](https://github.com/dickgroenenberg/galaxy_notes/wiki/Out-of-space-issue)
