@@ -3,6 +3,7 @@ Galaxy notes:
 * [Activate user](https://github.com/dickgroenenberg/galaxy_notes/wiki/Activate-user)
 * [Backup Repositories](https://github.com/dickgroenenberg/galaxy_notes/wiki/Backup-repositories)
 * [Conda envs](https://github.com/dickgroenenberg/galaxy_notes/wiki/Conda-envs-and-testing)
+* [Cron jobs](https://github.com/dickgroenenberg/galaxy_notes/wiki/Cronjobs)
 * [Install Tools](https://github.com/dickgroenenberg/galaxy_notes/wiki/Install-Tools)
 * [Make Otu Table](https://github.com/dickgroenenberg/galaxy_notes/wiki/make-otu-table)
 * [Multi to Singleline fas](https://github.com/dickgroenenberg/galaxy_notes/wiki/Singleline-Fasta)
