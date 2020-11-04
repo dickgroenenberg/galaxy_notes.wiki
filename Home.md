@@ -5,6 +5,7 @@
 |[Activate user](https://github.com/dickgroenenberg/galaxy_notes/wiki/Activate-user) | correct user account activation issue |
 |[Backup Repositories ](https://github.com/dickgroenenberg/galaxy_notes/wiki/Backup-repositories) | clone .git and .wiki repos |
 |[Conda envs](https://github.com/dickgroenenberg/galaxy_notes/wiki/Conda-envs-and-testing) | conda envs inside vs. outside Galaxy |
+|[Cron jobs](https://github.com/dickgroenenberg/galaxy_notes/wiki/Cronjobs)
 |[Install Tools](https://github.com/dickgroenenberg/galaxy_notes/wiki/Install-Tools) | envs created with .xml versus .yml |
 |[Make Otu Table](https://github.com/dickgroenenberg/galaxy_notes/wiki/make-otu-table) | formatting peculiarities |
 |[Multi to Singleline fas ](https://github.com/dickgroenenberg/galaxy_notes/wiki/Singleline-Fasta) | convert multiline fasta files to singleline |
