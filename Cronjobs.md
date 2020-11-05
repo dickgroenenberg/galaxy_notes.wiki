@@ -8,7 +8,7 @@ be run from `/home/galaxy/galaxy`\
 [**Naturalis_cron.sh**](https://github.com/dickgroenenberg/galaxy_notes/tree/master/Files) is a custom shell script in which all cleanup jobs can be set at once.\
 \
 To run **Naturalis_cron.sh** every night at 3 AM:\
-`* 3 * * * /usr/bin/env bash -c 'cd /home/galaxy/galaxy && source /home/galaxy/galaxy/.venv/bin/activate && /home/galaxy/galaxy/cron/Naturalis_cron.sh'`
+`* 3 * * * /usr/bin/env bash -c 'source /home/galaxy/galaxy/.venv/bin/activate && /home/galaxy/galaxy/cron/Naturalis_cron.sh'`
 
 
 ## cron syntax summary
