@@ -17,6 +17,8 @@ list active cronjobs\
 `crontab -l`\
 set or edit current cronjobs\
 `crontab -e`\
+delete cronjobs\
+`crontab -r`
 \
  **M**inute **H**our **D**ay_of_month **M**onth **D**ay_of_week\
 ` * * * * *`\
