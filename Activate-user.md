@@ -42,5 +42,12 @@ To export the galaxy_user table as CSV:\
 `COPY galaxy_user TO '/var/lib/postgresql/galaxy_user.csv' CSV;`\
 \
 To export only the email, username and disk_usage:\
-`COPY (SELECT email,username,disk_usage FROM galaxy_user) TO '/var/lib/postgresql/galaxy_usage.csv' CSV;`\
+`COPY (SELECT email,username,disk_usage FROM galaxy_user) TO '/var/lib/postgresql/galaxy_usage.csv' CSV;`
+***
+### PSQL queries from BASH
+
+Depending on what should be done with query result it might be more useful\
+to pipe the results to stdout. An example of running a PSQL query from BASH\
+is shown in [User statistics](https://github.com/dickgroenenberg/galaxy_notes/wiki/User-statistics)\
+\
 \
