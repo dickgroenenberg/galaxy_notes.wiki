@@ -2,7 +2,7 @@
 
 The **_cleanup_datasets.py_** and **_pgcleanup_datasets.py_** scripts require the galaxy virtual\
 environment to be activated (`source /home/galaxy/galaxy/.venv/bin/activate`)\
-By default Cron uses /bin/sh which does not support the `source` command [(link)](https://stackoverflow.com/questions/3287038/cron-and-virtualenv).\
+By default Cron uses /bin/sh which does not support the `source` command ([link](https://stackoverflow.com/questions/3287038/cron-and-virtualenv)).\
 Moreover these scripts make use of hard-coded relative paths and shoud therefore\
 be run from `/home/galaxy/galaxy`\
 [**Naturalis_cron.sh**](https://github.com/dickgroenenberg/galaxy_notes/blob/master/Files/Naturalis_cron.sh) is a custom shell script in which all cleanup jobs can be set at once.\
