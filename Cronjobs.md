@@ -5,7 +5,7 @@ environment to be activated (`source /home/galaxy/galaxy/.venv/bin/activate`)\
 By default Cron uses /bin/sh which does not support the `source` command.\
 Moreover these scripts make use of hard-coded relative paths and shoud therefore\
 be run from `/home/galaxy/galaxy`\
-[**Naturalis_cron.sh**](https://github.com/dickgroenenberg/galaxy_notes/tree/master/Files) is a custom shell script in which all cleanup jobs can be set at once.\
+[**Naturalis_cron.sh**](https://github.com/dickgroenenberg/galaxy_notes/blob/master/Files/Naturalis_cron.sh) is a custom shell script in which all cleanup jobs can be set at once.\
 \
 To run **Naturalis_cron.sh** every night at 3 AM:\
 `* 3 * * * /usr/bin/env bash -c 'source /home/galaxy/galaxy/.venv/bin/activate && /home/galaxy/galaxy/cron/Naturalis_cron.sh'`
