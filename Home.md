@@ -6,7 +6,7 @@
 |[Backup Repositories ](https://github.com/dickgroenenberg/galaxy_notes/wiki/Backup-repositories) | clone .git and .wiki repos |
 |[Conda envs](https://github.com/dickgroenenberg/galaxy_notes/wiki/Conda-envs-and-testing) | 'conda envs' inside versus outside Galaxy |
 |[Cron jobs](https://github.com/dickgroenenberg/galaxy_notes/wiki/Cronjobs) | set up cron in Galaxy |
-|[Filemerge and Opendiff](https://github.com/dickgroenenberg/galaxy_notes/wiki/Filemerge-and-Opendiff) | compare or merge files |
+|[Filemerge and opendiff &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;](https://github.com/dickgroenenberg/galaxy_notes/wiki/Filemerge-and-Opendiff) | compare or merge files |
 |[Install Tools](https://github.com/dickgroenenberg/galaxy_notes/wiki/Install-Tools) | envs created with .xml versus .yml |
 |[Make Otu Table](https://github.com/dickgroenenberg/galaxy_notes/wiki/make-otu-table) | formatting peculiarities |
 |[Multi to Singleline fas ](https://github.com/dickgroenenberg/galaxy_notes/wiki/Singleline-Fasta) | convert multiline fasta files to singleline |
