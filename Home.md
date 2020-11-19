@@ -4,7 +4,7 @@
 |[2to3](https://github.com/dickgroenenberg/galaxy_notes/wiki/2to3) | convert python2 scripts to py3 |
 |[Activate user](https://github.com/dickgroenenberg/galaxy_notes/wiki/Activate-user) | correct user account activation issue |
 |[Backup Repositories ](https://github.com/dickgroenenberg/galaxy_notes/wiki/Backup-repositories) | clone .git and .wiki repos |
-|[Conda envs](https://github.com/dickgroenenberg/galaxy_notes/wiki/Conda-envs-and-testing) | 'conda envs' inside versus outside Galaxy |
+|[Conda envs and testing](https://github.com/dickgroenenberg/galaxy_notes/wiki/Conda-envs-and-testing) | 'conda envs' inside versus outside Galaxy |
 |[Cron jobs](https://github.com/dickgroenenberg/galaxy_notes/wiki/Cronjobs) | set up cron in Galaxy |
 |[Filemerge and Opendiff](https://github.com/dickgroenenberg/galaxy_notes/wiki/Filemerge-and-Opendiff) | compare or merge files |
 |[Install Tools](https://github.com/dickgroenenberg/galaxy_notes/wiki/Install-Tools) | envs created with .xml versus .yml |
