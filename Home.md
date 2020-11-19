@@ -11,5 +11,6 @@
 |[Make Otu Table](https://github.com/dickgroenenberg/galaxy_notes/wiki/make-otu-table) | formatting peculiarities |
 |[Multi to Singleline fas ](https://github.com/dickgroenenberg/galaxy_notes/wiki/Singleline-Fasta) | convert multiline fasta files to singleline |
 |[Out of Space](https://github.com/dickgroenenberg/galaxy_notes/wiki/Out-of-space-issue) | clean Galaxy's temporary database |
+|[Rmate](https://github.com/dickgroenenberg/galaxy_notes/wiki/Rmate) | Use TextMate to edit remote files |
 |[User statistics](https://github.com/dickgroenenberg/galaxy_notes/wiki/User-statistics) | obtain sorted Galaxy database User statistics (using PSQL) |
 |[Workflows](https://github.com/dickgroenenberg/galaxy_notes/wiki/Workflows) | automate Galaxy; improves repeatability and facilitates testing |
