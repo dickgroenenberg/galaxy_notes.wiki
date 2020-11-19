@@ -13,4 +13,5 @@
 |[Out of Space](https://github.com/dickgroenenberg/galaxy_notes/wiki/Out-of-space-issue) | clean Galaxy's temporary database |
 |[Rmate](https://github.com/dickgroenenberg/galaxy_notes/wiki/Rmate) | Use TextMate to edit remote files |
 |[User statistics](https://github.com/dickgroenenberg/galaxy_notes/wiki/User-statistics) | obtain sorted Galaxy database User statistics (using PSQL) |
+|[User statistics 2](https://github.com/dickgroenenberg/galaxy_notes/wiki/User-statistics-2) | user statistics and quota |
 |[Workflows](https://github.com/dickgroenenberg/galaxy_notes/wiki/Workflows) | automate Galaxy; improves repeatability and facilitates testing |
