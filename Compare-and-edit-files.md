@@ -16,9 +16,11 @@ To start **Filemerge** and compare files on Galaxy from the terminal:\
 /Users/dickgroenenberg/Documents/Mountpoints/Produktie/galaxy/path/to/file_2`
 
 ### Edit a remote file with Textmate
-When remote servers that have been mounted:\
+Remote files can be edited by either opening the files on the remote volume\
+via a mounted path:\
 `mate /Users/dickgroenenberg/Documents/Mountpoints/Produktie/galaxy/path/to/file`\
 (this assumes the _mate_ shell commmand is installed).\
-Alternatively using **rmate** it should be possible to use Textmate in\
-a secure shell session (ssh):
-`rmate /path/to/file`
+\
+Alternatively, a better option might be to use **rmate**\
+directly in the ssh session.\
+**Rmate** method makes use of Reverse SSH Tunneling.
