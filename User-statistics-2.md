@@ -1,5 +1,6 @@
 ### User statistics 2
 This is an update, though not a replacement, of [User statistics](https://github.com/dickgroenenberg/galaxy_notes/wiki/User-statistics)\
+\
 If manually assigned, user quota will be shown. For some reason default quota\
 for registered users (though set and active) are **not** shown. This means that the\
 _user_quota_association_ between _galaxy_user_ and _quota_ (in the psql db) is **only**\
