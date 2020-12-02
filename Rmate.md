@@ -1,7 +1,7 @@
 ### Use TextMate to edit remote files
 This method makes use of SSH tunneling.\
-On the remote server install a version of rmate.\
-If you don't have Ruby installed (or don't want to\
+On the remote server install a version of **rmate**.\
+If you don't have Ruby installed (or don't want to)\
 you can install a [Bash version of rmate](https://github.com/aurora/rmate):\
 \
 `sudo wget -O /usr/local/bin/rmate https://raw.githubusercontent.com/aurora/rmate/master/rmate`\
