@@ -17,6 +17,12 @@ Show row(s) in 'galaxy_user' that have _fozzy.bear_ in email-address:\
 \
 Activate user fozzy bear:\
 `UPDATE galaxy_user SET active='t' WHERE email='fozzy.bear@naturalis.nl';`
+### PSQL as ubuntu
+Show inactive accounts:\
+`sudo -u postgres -H -- psql -d galaxydb -c "SELECT email,username,active FROM galaxy_user WHERE active='f';"`
+
+Activate user fozzy bear:\
+`sudo -u postgres -H -- psql -d galaxydb -c "UPDATE galaxy_user SET active='t' WHERE email='fozzy.bear@naturalis.nl';"`
 ***
 ### About PSQL
 With multipage output use:\
@@ -44,10 +50,7 @@ To export the galaxy_user table as CSV:\
 To export only the email, username and disk_usage:\
 `COPY (SELECT email,username,disk_usage FROM galaxy_user) TO '/var/lib/postgresql/galaxy_usage.csv' CSV;`
 ***
-### PSQL queries from BASH
+### PSQL and BASH
 
 Depending on what should be done with query result it might be more useful\
-to pipe the results to stdout. An example of running a PSQL query from BASH\
-is shown in [User statistics](https://github.com/dickgroenenberg/galaxy_notes/wiki/User-statistics)\
-\
-\
+to pipe the results to stdout. An example of PSQL and BASH is shown in [User statistics](https://github.com/dickgroenenberg/galaxy_notes/wiki/User-statistics)
