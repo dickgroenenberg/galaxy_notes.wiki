@@ -1,5 +1,5 @@
 Obtain mail list (with only active users if desired) and sort.\
-If taken from User_statistics the first column can be obtained with awk:\
+If taken from [User_statistics](https://github.com/dickgroenenberg/galaxy_notes/wiki/User-statistics) the first column can be obtained with awk:\
 `awk '{print $1}' input_1.txt | sort -n > List_1_sort.txt`\
 `awk '{print $1}' input_2.txt | sort -n > List_2_sort.txt`\
 \
