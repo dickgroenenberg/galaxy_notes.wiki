@@ -12,4 +12,5 @@ Galaxy notes:
 * [Rmate](https://github.com/dickgroenenberg/galaxy_notes/wiki/Rmate)
 * [User statistics](https://github.com/dickgroenenberg/galaxy_notes/wiki/User-statistics)
 * [User statistics 2](https://github.com/dickgroenenberg/galaxy_notes/wiki/User-statistics-2)
+* [User statistics COMMpare](https://github.com/dickgroenenberg/galaxy_notes/wiki/User-statistics-COMMpare-email)
 * [Workflows](https://github.com/dickgroenenberg/galaxy_notes/wiki/Workflows)
