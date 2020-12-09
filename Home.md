@@ -12,6 +12,7 @@
 |[Multi to Singleline fas ](https://github.com/dickgroenenberg/galaxy_notes/wiki/Singleline-Fasta) | convert multiline fasta files to singleline |
 |[Out of Space](https://github.com/dickgroenenberg/galaxy_notes/wiki/Out-of-space-issue) | clean Galaxy's temporary database |
 |[Rmate](https://github.com/dickgroenenberg/galaxy_notes/wiki/Rmate) | Use TextMate to edit remote files |
+|[Set locale](https://github.com/dickgroenenberg/galaxy_notes/wiki/Set-Locale) | fix missing locale error |
 |[User statistics](https://github.com/dickgroenenberg/galaxy_notes/wiki/User-statistics) | obtain sorted Galaxy database User statistics (using PSQL) |
 |[User statistics 2](https://github.com/dickgroenenberg/galaxy_notes/wiki/User-statistics-2) | user statistics and quota |
 |[User statistics COMMpare](https://github.com/dickgroenenberg/galaxy_notes/wiki/User-statistics-COMMpare-email)| compare sorted mail lists|
