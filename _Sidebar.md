@@ -2,6 +2,7 @@ Galaxy notes:
 * [2to3](https://github.com/dickgroenenberg/galaxy_notes/wiki/2to3)
 * [Activate user](https://github.com/dickgroenenberg/galaxy_notes/wiki/Activate-user)
 * [Backup Repositories](https://github.com/dickgroenenberg/galaxy_notes/wiki/Backup-repositories)
+* [Checkout release](https://github.com/dickgroenenberg/galaxy_notes/wiki/Checkout-release)
 * [Conda envs](https://github.com/dickgroenenberg/galaxy_notes/wiki/Conda-envs)
 * [Cron jobs](https://github.com/dickgroenenberg/galaxy_notes/wiki/Cronjobs)
 * [Filemerge and opendiff](https://github.com/dickgroenenberg/galaxy_notes/wiki/Filemerge-and-opendiff)
