@@ -8,6 +8,7 @@ Galaxy notes:
 * [Filemerge and opendiff](https://github.com/dickgroenenberg/galaxy_notes/wiki/Filemerge-and-opendiff)
 * [Install Tools](https://github.com/dickgroenenberg/galaxy_notes/wiki/Install-Tools)
 * [Make Otu Table](https://github.com/dickgroenenberg/galaxy_notes/wiki/make-otu-table)
+* [Merge Reads Flash](https://github.com/dickgroenenberg/galaxy_notes/wiki/Merge-reads-flash)
 * [Multi to Singleline fas](https://github.com/dickgroenenberg/galaxy_notes/wiki/Singleline-Fasta)
 * [Out of Space](https://github.com/dickgroenenberg/galaxy_notes/wiki/Out-of-space-issue)
 * [Rmate](https://github.com/dickgroenenberg/galaxy_notes/wiki/Rmate)
