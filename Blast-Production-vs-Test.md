@@ -11,6 +11,13 @@ a **MissingOutputException**. In that case adjust:
 
 `output/12S/12S.fa.nhr` to `output/12S/12S.fa.01.nhr`
 
+When creating a custom script to mine Bold (especially because there's\
+an issue with the Api which prevents downloading the complete dataset\
+for Arthropods), the same **MissingOutputException** occured. In this\
+case it was caused by the fact that the Snakefile required a 'XXX.fa.nal'\
+file. It turns out that such a file is only created for larger blastdbs,\
+or when a blastdb is created from multiple input files.
+
 Another issue is the size of the blastdb exceeding the default (1 Gb).\
 To increase the size of the blastdb (max 4 Gb) add **-max_file_sz** option\
 to the affected **makeblastdb** command in the Snakefile (for 2 Gb):
