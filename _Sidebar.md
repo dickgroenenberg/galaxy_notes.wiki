@@ -3,6 +3,7 @@ Galaxy notes:
 * [Activate user](https://github.com/dickgroenenberg/galaxy_notes/wiki/Activate-user)
 * [Backup Repositories](https://github.com/dickgroenenberg/galaxy_notes/wiki/Backup-repositories)
 * [Blast dbs](https://github.com/dickgroenenberg/galaxy_notes/wiki/Blast-Production-vs-Test)
+* [Blastdb genbank](https://github.com/dickgroenenberg/galaxy_notes/wiki/Blastdb-genbank)
 * [Checkout release](https://github.com/dickgroenenberg/galaxy_notes/wiki/Checkout-release)
 * [Conda envs](https://github.com/dickgroenenberg/galaxy_notes/wiki/Conda-envs)
 * [Cron jobs](https://github.com/dickgroenenberg/galaxy_notes/wiki/Cronjobs)
