@@ -15,6 +15,6 @@ Make sure to expand the files after download:
 On 20-04-2020 the size of the nt blastdb was 111 Gb, compared to\
 80 Gb on 05-03-2020.
 
-More information regarding the preformatted blastdbs:\
+More information regarding BLAST preformatted blastdbs:\
 [blastdb.html](ftp://ftp.ncbi.nlm.nih.gov/blast/documents/blastdb.html)\
 [NCBI.books](https://www.ncbi.nlm.nih.gov/books/NBK62345/)
