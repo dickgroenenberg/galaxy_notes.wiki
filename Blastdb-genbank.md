@@ -6,9 +6,11 @@ is downloaded **_directly_** from NCBI. This can be done using:
 
 `wget ftp://ftp.ncbi.nlm.nih.gov/blast/db/nt.*tar.gz`
 
-notice there are different files; **nt.*.tar.gz** is the non-redundant\
-_**nucleotide**_ database and **nr.*.tar.gz** is the non-redundant _**protein**_\
-database. 
+Notice that **nt.*.tar.gz** is the non-redundant _**nucleotide**_ database\
+whereas **nr.*.tar.gz** is the non-redundant _**protein**_ database.\
+Make sure to expand the files after download:
+
+`ls *.gz |xargs -n1 tar -xzf`
 
 On 20-04-2020 the size of the nt blastdb was 82 Gb, compared to\
 80 Gb on 05-03-2020.
