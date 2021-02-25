@@ -33,7 +33,7 @@ described above.
  \
  \
 **Future prospects**\
-Using Blastdb ver 5 allows blasting limited by [taxonomy](ftp://ftp.ncbi.nlm.nih.gov/blast/db/v5/blastdbv5.pdf) and/or [targeted loci](https://www.ncbi.nlm.nih.gov/refseq/targetedloci/).\
+Using [Blastdb ver 5](https://www.youtube.com/watch?v=c-pFrvX5Aiw) allows blasting limited by [taxonomy](ftp://ftp.ncbi.nlm.nih.gov/blast/db/v5/blastdbv5.pdf) and/or [targeted loci](https://www.ncbi.nlm.nih.gov/refseq/targetedloci/).\
 In theory this should make the use of subsets (bacterial_genome_selection,\
 12S, 16S) redundant. However not all of our subsets are currently availabe\
 within the targetedloci datasets (i.e. COI, matK ..)
