@@ -2,6 +2,7 @@ Galaxy notes:
 * [2to3](https://github.com/dickgroenenberg/galaxy_notes/wiki/2to3)
 * [Activate user](https://github.com/dickgroenenberg/galaxy_notes/wiki/Activate-user)
 * [Backup Repositories](https://github.com/dickgroenenberg/galaxy_notes/wiki/Backup-repositories)
+* [Blast mapping](https://github.com/dickgroenenberg/galaxy_notes/wiki/Blast-mapping-file)
 * [Blast dbs](https://github.com/dickgroenenberg/galaxy_notes/wiki/Blast-Production-vs-Test)
 * [Blastdb genbank](https://github.com/dickgroenenberg/galaxy_notes/wiki/Blastdb-genbank)
 * [Checkout release](https://github.com/dickgroenenberg/galaxy_notes/wiki/Checkout-release)
