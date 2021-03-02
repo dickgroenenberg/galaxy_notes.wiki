@@ -8,10 +8,10 @@ Probably caused by change in 'nucl_gb.accession2taxid' (taxdump.zip -> newtaxdum
 **Solution:** the first column of the mapping_file (.map) should\
 be adjusted for each of the subsets.
 
-Either by removing the version-number of the accession in the mapping file:\
+Either by [removing the version-number](https://www.biostars.org/p/200742/) of the accession in the mapping file:
 
 `mv example.map example.map.back`\
-`sed 's/\.[0-9]\+ / /g' example.map.back > example.map`\
+`sed 's/\.[0-9]\+ / /g' example.map.back > example.map`
 
 Or prefixing the first column of the mapping file with "lcl|"\
 (see [prefixing ad hoc identifiers for releases prior to BLAST+ 2.9.0](https://www.ncbi.nlm.nih.gov/books/NBK279688/)):\
