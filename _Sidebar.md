@@ -16,6 +16,7 @@ Galaxy notes:
 * [Out of Space](https://github.com/dickgroenenberg/galaxy_notes/wiki/Out-of-space-issue)
 * [Rmate](https://github.com/dickgroenenberg/galaxy_notes/wiki/Rmate)
 * [Set Locale](https://github.com/dickgroenenberg/galaxy_notes/wiki/Set-Locale)
+* [Stdout](https://github.com/dickgroenenberg/galaxy_notes/wiki/Stdout)
 * [Tool menu](https://github.com/dickgroenenberg/galaxy_notes/wiki/Tool-menu)
 * [User statistics](https://github.com/dickgroenenberg/galaxy_notes/wiki/User-statistics)
 * [User statistics 2](https://github.com/dickgroenenberg/galaxy_notes/wiki/User-statistics-2)
