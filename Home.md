@@ -4,6 +4,7 @@
 |[2to3](https://github.com/dickgroenenberg/galaxy_notes/wiki/2to3) | convert python2 scripts to py3 |
 |[Activate user](https://github.com/dickgroenenberg/galaxy_notes/wiki/Activate-user) | correct user account activation issue |
 |[Backup Repositories ](https://github.com/dickgroenenberg/galaxy_notes/wiki/Backup-repositories) | clone .git and .wiki repos |
+|[Blast mapping](https://github.com/dickgroenenberg/galaxy_notes/wiki/Blast-mapping-file) | correct mapping issue db4 vs 5 |
 |[Checkout release](https://github.com/dickgroenenberg/galaxy_notes/wiki/Checkout-release) | upgrade or downgrade Galaxy |
 |[Conda envs](https://github.com/dickgroenenberg/galaxy_notes/wiki/Conda-envs) | 'conda envs' inside versus outside Galaxy |
 |[Cron jobs](https://github.com/dickgroenenberg/galaxy_notes/wiki/Cronjobs) | set up cron in Galaxy |
