@@ -10,7 +10,7 @@
 |[Checkout release](https://github.com/dickgroenenberg/galaxy_notes/wiki/Checkout-release) | upgrade or downgrade Galaxy |
 |[Conda envs](https://github.com/dickgroenenberg/galaxy_notes/wiki/Conda-envs) | 'conda envs' inside versus outside Galaxy |
 |[Cron jobs](https://github.com/dickgroenenberg/galaxy_notes/wiki/Cronjobs) | set up cron in Galaxy |
-|[Filemerge and opendiff &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;](https://github.com/dickgroenenberg/galaxy_notes/wiki/Filemerge-and-Opendiff) | compare or merge files |
+|[Filemerge and opendiff](https://github.com/dickgroenenberg/galaxy_notes/wiki/Filemerge-and-Opendiff) | compare or merge files |
 |[Galaxy training](https://github.com/dickgroenenberg/galaxy_notes/wiki/Galaxy-training) | tutorials and instruction vids GTN |
 |[Install Tools](https://github.com/dickgroenenberg/galaxy_notes/wiki/Install-Tools) | envs created with .xml versus .yml |
 |[Make Otu Table](https://github.com/dickgroenenberg/galaxy_notes/wiki/make-otu-table) | formatting peculiarities |
@@ -19,7 +19,7 @@
 |[Out of Space](https://github.com/dickgroenenberg/galaxy_notes/wiki/Out-of-space-issue) | clean Galaxy's temporary database |
 |[Rmate](https://github.com/dickgroenenberg/galaxy_notes/wiki/Rmate) | Use TextMate to edit remote files |
 |[Set locale](https://github.com/dickgroenenberg/galaxy_notes/wiki/Set-Locale) | fix missing locale error |
-|[StdOut](https://github.com/dickgroenenberg/galaxy_notes/wiki/Stdout) | show standard output in Galaxy |
+|[StdOut](https://github.com/dickgroenenberg/galaxy_notes/wiki/Stdout) | show standard output in Galaxy GUI |
 |[Tool menu](https://github.com/dickgroenenberg/galaxy_notes/wiki/Tool-menu)| add, remove, order, rename tools in tool menu |
 |[User statistics](https://github.com/dickgroenenberg/galaxy_notes/wiki/User-statistics) | obtain sorted Galaxy database User statistics (using PSQL) |
 |[User statistics 2](https://github.com/dickgroenenberg/galaxy_notes/wiki/User-statistics-2) | user statistics and quota |
