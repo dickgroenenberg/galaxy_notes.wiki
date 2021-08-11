@@ -21,6 +21,7 @@
 |[Rmate](https://github.com/dickgroenenberg/galaxy_notes/wiki/Rmate) | Use TextMate to edit remote files |
 |[Set locale](https://github.com/dickgroenenberg/galaxy_notes/wiki/Set-Locale) | fix missing locale error |
 |[StdOut](https://github.com/dickgroenenberg/galaxy_notes/wiki/Stdout) | show standard output in Galaxy GUI |
+|[String in files](https://github.com/dickgroenenberg/galaxy_notes/wiki/String-in-files) | search string and return files in path recursively |
 |[Tool menu](https://github.com/dickgroenenberg/galaxy_notes/wiki/Tool-menu)| add, remove, order, rename tools in tool menu |
 |[User statistics](https://github.com/dickgroenenberg/galaxy_notes/wiki/User-statistics) | obtain sorted Galaxy database User statistics (using PSQL) |
 |[User statistics 2](https://github.com/dickgroenenberg/galaxy_notes/wiki/User-statistics-2) | user statistics and quota |
