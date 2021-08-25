@@ -3,6 +3,7 @@
 |-|-|
 |[2to3](https://github.com/dickgroenenberg/galaxy_notes/wiki/2to3) | convert python2 scripts to py3 |
 |[Activate user](https://github.com/dickgroenenberg/galaxy_notes/wiki/Activate-user) | correct user account activation issue |
+|[Ansible tool menu](https://github.com/dickgroenenberg/galaxy_notes/wiki/Ansible-Tool-Menu) | edit tool menu with Ansible install |
 |[Backup Repositories ](https://github.com/dickgroenenberg/galaxy_notes/wiki/Backup-repositories) | clone .git and .wiki repos |
 |[Blast dbs](https://github.com/dickgroenenberg/galaxy_notes/wiki/Blast-Production-vs-Test) | update issues and xml differences Production and Test |
 |[Blast db genbank](https://github.com/dickgroenenberg/galaxy_notes/wiki/Blastdb-genbank) | nt is downloaded as db not fas |
