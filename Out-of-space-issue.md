@@ -11,3 +11,9 @@ getting these to work in the current version of Galaxy. So for the time being, j
  this temporary database:
 
 `rm -r /home/galaxy/galaxy/database/tmp/*`
+
+Actually most of /dev/sda1 seems to be taken up by superseded conda packages (/opt/anaconda3/pkgs).\
+Remove unused packaged with:
+
+`conda clean -a`
+
