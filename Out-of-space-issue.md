@@ -17,3 +17,6 @@ Remove unused packaged with:
 
 `conda clean -a`
 
+Other folders (at least on Galaxy-Test) to keep an eye on are:\
+/opt/anaconda3/envs and /home/galaxy/Tools
+
