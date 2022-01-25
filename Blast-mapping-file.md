@@ -14,13 +14,13 @@ Either by [removing the version-number](https://www.biostars.org/p/200742/) of t
 `sed 's/\.[0-9]\+ / /g' example.map.back > example.map`
 
 Or prefixing the first column of the mapping file with "lcl|"\
-(see [prefixing ad hoc identifiers for releases prior to BLAST+ 2.9.0](https://www.ncbi.nlm.nih.gov/books/NBK279688/)):\
+(see [prefixing ad hoc identifiers for releases prior to BLAST+ 2.9.0](https://www.ncbi.nlm.nih.gov/books/NBK279688/)):
 
 `mv example.map example.map.back`\
 `awk '{print "lcl|"$0}' example.map.back > example.map`\
  \
  \
-**Issue: No mapping file created for bacterial_genome_selection**\
+**Issue: No mapping file created for bacterial_genome_selection**
 
 **Solution:** change "-m bacterial_accession" to "/NT/accession_taxonid"\
 Keep in mind that without modifying the Snakefile, makeblastdb has to be\
