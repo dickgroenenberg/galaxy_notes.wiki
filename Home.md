@@ -17,6 +17,7 @@
 |[Install Tools](https://github.com/dickgroenenberg/galaxy_notes/wiki/Install-Tools) | envs created with .xml versus .yml |
 |[Make Otu Table](https://github.com/dickgroenenberg/galaxy_notes/wiki/make-otu-table) | formatting peculiarities |
 |[Merge Reads Flash](https://github.com/dickgroenenberg/galaxy_notes/wiki/Merge-reads-flash) | basename requirements |
+|[Merge Reads error](https://github.com/dickgroenenberg/galaxy_notes/wiki/Merge-reads-error) | incomplete read-pairs |
 |[Multi to Singleline fas ](https://github.com/dickgroenenberg/galaxy_notes/wiki/Multi-to-Singleline-Fasta) | convert multiline fasta files to singleline |
 |[Out of Space](https://github.com/dickgroenenberg/galaxy_notes/wiki/Out-of-space-issue) | clean Galaxy's temporary database |
 |[Rmate](https://github.com/dickgroenenberg/galaxy_notes/wiki/Rmate) | Use TextMate to edit remote files |
