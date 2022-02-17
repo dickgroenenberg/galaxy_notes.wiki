@@ -12,6 +12,8 @@ getting these to work in the current version of Galaxy. So for the time being, j
 
 `rm -r /home/galaxy/galaxy/database/tmp/*`
 
+### \/dev/sda1
+
 Actually most of /dev/sda1 seems to be taken up by superseded conda packages (/opt/anaconda3/pkgs).\
 Remove unused packaged with:
 
@@ -19,4 +21,9 @@ Remove unused packaged with:
 
 Other folders (at least on Galaxy-Test) to keep an eye on are:\
 /opt/anaconda3/envs and /home/galaxy/Tools
+
+### \/dev/sda1 with Ansible
+
+If galaxy was installed using [Ansible](https://training.galaxyproject.org/archive/2021-11-01/topics/admin/tutorials/ansible-galaxy/tutorial.html) /dev/sda can run out of space because of automated backups of the \
+PSQL database. To quickly regain diskspace remove all but the last backup (keep current!) from /data/backups/
 
