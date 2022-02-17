@@ -17,6 +17,6 @@ with a zip file).
 Check [Confused about Histories and Workflows?](https://training.galaxyproject.org/training-material/topics/galaxy-interface/tutorials/history-to-workflow/tutorial.html#motivation)
 
 If a started workflow keeps hanging with the following message:\
-`Step state: "Loading step state summary.."`\
+`Step scheduling: "Loading step state summary.."`\
 `Job execution: "Loading job summary"`\
 Try restarting galaxy.
