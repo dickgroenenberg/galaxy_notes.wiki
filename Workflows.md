@@ -12,3 +12,11 @@ Note: This workflow starts with zipping a merged and trimmed fastq file.\
 (make-otu-table requires input to be in zip format). Make sure your input\
 is in the same format (ie. skip the first step of this workflow if you start\
 with a zip file).
+
+**History vs. Workflow**\
+Check [Confused about Histories and Workflows?](https://training.galaxyproject.org/training-material/topics/galaxy-interface/tutorials/history-to-workflow/tutorial.html#motivation)
+
+If a started workflow keeps hanging with the following message:\
+`Step state: "Loading step state summary.."`\
+`Job execution: "Loading job summary"`\
+Try restarting galaxy.
