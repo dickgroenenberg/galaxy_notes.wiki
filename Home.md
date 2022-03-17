@@ -20,7 +20,8 @@
 |[Merge Reads error](https://github.com/dickgroenenberg/galaxy_notes/wiki/Merge-reads-error) | incomplete read-pairs |
 |[Multi to Singleline fas ](https://github.com/dickgroenenberg/galaxy_notes/wiki/Multi-to-Singleline-Fasta) | convert multiline fasta files to singleline |
 |[Out of Space](https://github.com/dickgroenenberg/galaxy_notes/wiki/Out-of-space-issue) | clean Galaxy's temporary database |
-|[Rmate](https://github.com/dickgroenenberg/galaxy_notes/wiki/Rmate) | Use TextMate to edit remote files |
+|[Rmate](https://github.com/dickgroenenberg/galaxy_notes/wiki/Rmate) | use TextMate to edit remote files |
+|[Rsync and Checksum](https://github.com/dickgroenenberg/galaxy_notes/wiki/Rsync-and-Checksum) | copy BLASTdatabases between instances |
 |[Set locale](https://github.com/dickgroenenberg/galaxy_notes/wiki/Set-Locale) | fix missing locale error |
 |[StdOut](https://github.com/dickgroenenberg/galaxy_notes/wiki/Stdout) | show standard output in Galaxy GUI |
 |[String in files](https://github.com/dickgroenenberg/galaxy_notes/wiki/String-in-files) | search string and return files in path recursively |
