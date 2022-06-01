@@ -26,3 +26,6 @@ two under _"def usearch_cluster(outputFolder)"_.\
 \
 basically means:\
 **`usearch11 -cluster_otus`** followwed by all options/positional arguments (cluster_otus = Uparse).
+***
+Check this
+https://github.com/dickgroenenberg/galaxy_notes/blob/master/Files/%20176.jpg
