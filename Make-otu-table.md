@@ -27,5 +27,7 @@ two under _"def usearch_cluster(outputFolder)"_.\
 basically means:\
 **`usearch11 -cluster_otus`** followwed by all options/positional arguments (cluster_otus = Uparse).
 ***
-Check this
-https://github.com/dickgroenenberg/galaxy_notes/blob/master/Files/%20176.jpg
+Make sure the right file type is selected!\
+If you provide a fasta file (can only be vsearch which allows both fasta/fastq; dada2 requires fastq)\
+make sure the file type is not set to fastq (which is the default), otherwise a memmory error will occur:
+![error](https://github.com/dickgroenenberg/galaxy_notes/blob/master/Files/%20176.jpg)
