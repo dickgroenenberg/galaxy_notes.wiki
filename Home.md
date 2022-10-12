@@ -13,6 +13,7 @@
 |[Cron jobs](https://github.com/dickgroenenberg/galaxy_notes/wiki/Cronjobs) | set up cron in Galaxy |
 |[Filemerge and opendiff](https://github.com/dickgroenenberg/galaxy_notes/wiki/Filemerge-and-Opendiff) | compare or merge files |
 |[Galaxy training](https://github.com/dickgroenenberg/galaxy_notes/wiki/Galaxy-training) | tutorials and instruction vids GTN |
+|[Git stuff](https://github.com/dickgroenenberg/galaxy_notes/wiki/Git-stuff) | some notes on git |
 |[Internal service error](https://github.com/dickgroenenberg/galaxy_notes/wiki/Internal-server-error-(500)) | file upload not working |
 |[Install Tools](https://github.com/dickgroenenberg/galaxy_notes/wiki/Install-Tools) | envs created with .xml versus .yml |
 |[Make Otu Table](https://github.com/dickgroenenberg/galaxy_notes/wiki/make-otu-table) | formatting peculiarities |
