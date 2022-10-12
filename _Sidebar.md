@@ -10,6 +10,7 @@ Galaxy notes:
 * [Cron jobs](https://github.com/dickgroenenberg/galaxy_notes/wiki/Cronjobs)
 * [Filemerge and opendiff](https://github.com/dickgroenenberg/galaxy_notes/wiki/Filemerge-and-opendiff)
 * [Install Tools](https://github.com/dickgroenenberg/galaxy_notes/wiki/Install-Tools)
+* [Git stuff](https://github.com/dickgroenenberg/galaxy_notes/wiki/Git-stuff)
 * [Make Otu Table](https://github.com/dickgroenenberg/galaxy_notes/wiki/make-otu-table)
 * [Merge Reads Flash](https://github.com/dickgroenenberg/galaxy_notes/wiki/Merge-reads-flash)
 * [Multi to Singleline fas](https://github.com/dickgroenenberg/galaxy_notes/wiki/Multi-to-Singleline-Fasta)
