@@ -27,4 +27,7 @@ https://"repo-address"/commit/"hash"
 `git pull origin hash1 (hash2 hash3 ..)`  
 
 **show hash commit message:**  
-`sudo git log --format=%B -n 1 <hash>`
+`sudo git log --format=%B -n 1 <hash>`  
+
+**display name of current branch:**
+`git rev-parse --abbrev-ref HEAD`
