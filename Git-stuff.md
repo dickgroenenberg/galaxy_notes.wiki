@@ -29,5 +29,7 @@ https://"repo-address"/commit/"hash"
 **show hash commit message:**  
 `sudo git log --format=%B -n 1 <hash>`  
 
-**display name of current branch:**
-`git rev-parse --abbrev-ref HEAD`
+**display name of current branch:**  
+`git rev-parse --abbrev-ref HEAD`  
+
+
