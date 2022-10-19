@@ -25,3 +25,6 @@ https://"repo-address"/commit/"hash"
 
 **import specific hash(es) from origin to local (master):**  
 `git pull origin hash1 (hash2 hash3 ..)`  
+
+**show hash commit message:**  
+`sudo git log --format=%B -n 1 <hash>`
