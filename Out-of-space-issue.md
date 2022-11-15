@@ -25,5 +25,10 @@ Other folders (at least on Galaxy-Test) to keep an eye on are:\
 ### \/dev/sda1 with Ansible
 
 If galaxy was installed using [Ansible](https://training.galaxyproject.org/archive/2021-11-01/topics/admin/tutorials/ansible-galaxy/tutorial.html) /dev/sda can run out of space because of automated backups of the \
-PSQL database. To quickly regain diskspace remove all but the last backup (keep current!) from /data/backups/
+PSQL database. To quickly regain diskspace remove all but the last backup (keep current!) from /data/backups/  
 
+### clear journalctl
+To keep the last two days only:  
+`sudo journalctl --vacuum-time=2d`  
+To keep the only the last 100 MB of log files:  
+`sudo journalctl --vacuum-size=100M`  
