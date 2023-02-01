@@ -21,6 +21,7 @@
 |[Merge Reads error](https://github.com/dickgroenenberg/galaxy_notes/wiki/Merge-reads-error) | incomplete read-pairs |
 |[Multi to Singleline fas ](https://github.com/dickgroenenberg/galaxy_notes/wiki/Multi-to-Singleline-Fasta) | convert multiline fasta files to singleline |
 |[Out of Space](https://github.com/dickgroenenberg/galaxy_notes/wiki/Out-of-space-issue) | clean Galaxy's temporary database |
+|[Restart Galaxy](https://github.com/dickgroenenberg/galaxy_notes/wiki/Restart-Galaxy) | show status or restart Galaxy Ansible |
 |[Rmate](https://github.com/dickgroenenberg/galaxy_notes/wiki/Rmate) | use TextMate to edit remote files |
 |[Rsync and Checksum](https://github.com/dickgroenenberg/galaxy_notes/wiki/Rsync-and-Checksum) | copy BLASTdatabases between instances |
 |[Set locale](https://github.com/dickgroenenberg/galaxy_notes/wiki/Set-Locale) | fix missing locale error |
