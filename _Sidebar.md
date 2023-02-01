@@ -16,6 +16,7 @@ Galaxy notes:
 * [Merge Reads Flash](https://github.com/dickgroenenberg/galaxy_notes/wiki/Merge-reads-flash)
 * [Multi to Singleline fas](https://github.com/dickgroenenberg/galaxy_notes/wiki/Multi-to-Singleline-Fasta)
 * [Out of Space](https://github.com/dickgroenenberg/galaxy_notes/wiki/Out-of-space-issue)
+* [Restart Galaxy] (https://github.com/dickgroenenberg/galaxy_notes/wiki/Restart-Galaxy)
 * [Rmate](https://github.com/dickgroenenberg/galaxy_notes/wiki/Rmate)
 * [Set Locale](https://github.com/dickgroenenberg/galaxy_notes/wiki/Set-Locale)
 * [Stdout](https://github.com/dickgroenenberg/galaxy_notes/wiki/Stdout)
